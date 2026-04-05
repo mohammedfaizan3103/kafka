@@ -1,0 +1,10 @@
+mail1.com
+mail2.com
+mail3.com
+mail4.com
+mail5.com
+mail6.com
+mail7.com
+mail8.com
+mail9.com
+mail10.com
